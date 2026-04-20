@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250mm" height="175mm" viewBox="0 0 250 175">
+  <title>Checkerboard 9x6 inner corners, 25 mm squares</title>
+  <desc>OpenCV checkerboard for camera calibration. 9x6 inner corners, 25 mm squares.</desc>
+  <rect x="0" y="0" width="250" height="175" fill="#ffffff" />
+
+  <rect x="25" y="0" width="25" height="25" fill="#000000" />
+  <rect x="75" y="0" width="25" height="25" fill="#000000" />
+  <rect x="125" y="0" width="25" height="25" fill="#000000" />
+  <rect x="175" y="0" width="25" height="25" fill="#000000" />
+  <rect x="225" y="0" width="25" height="25" fill="#000000" />
+
+  <rect x="0" y="25" width="25" height="25" fill="#000000" />
+  <rect x="50" y="25" width="25" height="25" fill="#000000" />
+  <rect x="100" y="25" width="25" height="25" fill="#000000" />
+  <rect x="150" y="25" width="25" height="25" fill="#000000" />
+  <rect x="200" y="25" width="25" height="25" fill="#000000" />
+
+  <rect x="25" y="50" width="25" height="25" fill="#000000" />
+  <rect x="75" y="50" width="25" height="25" fill="#000000" />
+  <rect x="125" y="50" width="25" height="25" fill="#000000" />
+  <rect x="175" y="50" width="25" height="25" fill="#000000" />
+  <rect x="225" y="50" width="25" height="25" fill="#000000" />
+
+  <rect x="0" y="75" width="25" height="25" fill="#000000" />
+  <rect x="50" y="75" width="25" height="25" fill="#000000" />
+  <rect x="100" y="75" width="25" height="25" fill="#000000" />
+  <rect x="150" y="75" width="25" height="25" fill="#000000" />
+  <rect x="200" y="75" width="25" height="25" fill="#000000" />
+
+  <rect x="25" y="100" width="25" height="25" fill="#000000" />
+  <rect x="75" y="100" width="25" height="25" fill="#000000" />
+  <rect x="125" y="100" width="25" height="25" fill="#000000" />
+  <rect x="175" y="100" width="25" height="25" fill="#000000" />
+  <rect x="225" y="100" width="25" height="25" fill="#000000" />
+
+  <rect x="0" y="125" width="25" height="25" fill="#000000" />
+  <rect x="50" y="125" width="25" height="25" fill="#000000" />
+  <rect x="100" y="125" width="25" height="25" fill="#000000" />
+  <rect x="150" y="125" width="25" height="25" fill="#000000" />
+  <rect x="200" y="125" width="25" height="25" fill="#000000" />
+
+  <rect x="25" y="150" width="25" height="25" fill="#000000" />
+  <rect x="75" y="150" width="25" height="25" fill="#000000" />
+  <rect x="125" y="150" width="25" height="25" fill="#000000" />
+  <rect x="175" y="150" width="25" height="25" fill="#000000" />
+  <rect x="225" y="150" width="25" height="25" fill="#000000" />
+</svg>
